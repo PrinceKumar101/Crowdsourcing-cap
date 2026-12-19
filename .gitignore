@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+backend/src/generated/prisma/
+dist/
+target/
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+.idea/
+.vscode/
+Thumbs.db
